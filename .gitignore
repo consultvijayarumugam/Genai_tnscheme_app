@@ -1,0 +1,22 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# API Keys and Environment Secrets
+.env
+
+# Python Caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# VS Code Settings
+.vscode/
+
+# Local Vector Database Files
+# (Optional: keep this if you want judges to clone the database pre-built, 
+# but usually it's better to let them run ingest.py themselves)
+# faiss_index/
